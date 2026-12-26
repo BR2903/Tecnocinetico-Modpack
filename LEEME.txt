@@ -1,0 +1,94 @@
+TECNOCINÉTICO — MODPACK v1 (Minecraft 1.20.1 + Forge 47.4.10)
+================================================================
+
+Contenido
+---------
+  forge-1.20.1-47.4.10-installer.jar   Instalador oficial de Forge (el mismo con el que se desarrolló el mod)
+  mods/
+    tecnocinetico-1.0.0.jar             El mod
+    create-1.20.1-6.0.8.jar             Create (obligatorio; ya incluye Flywheel, Ponder y Registrate)
+    createaddition-1.20.1-1.3.3.jar     Create Crafts & Additions (obligatorio: alternadores y cables de electricidad)
+    jei-1.20.1-forge-15.74.0.234.jar    JEI (opcional, muy recomendado: muestra todas las recetas y máquinas)
+    InventoryProfilesNext-forge-1.20-1.10.20.jar   Inventory Profiles Next (opcional, solo cliente: ordenar cofres e inventario)
+    libIPN-forge-1.20-4.0.2.jar                    Librería que necesita Inventory Profiles Next
+    kotlinforforge-4.13.0-all.jar                  Kotlin for Forge, también lo necesita Inventory Profiles Next
+    MouseTweaks-forge-mc1.20.1-2.25.1.jar          Mouse Tweaks (opcional, solo cliente: mover objetos arrastrando y con la rueda)
+
+Los mods de terceros son los archivos oficiales de Modrinth (comprobados con su huella SHA-1).
+Todos los jugadores deben tener EXACTAMENTE Tecnocinético, Create y Create Crafts & Additions (y JEI recomendado).
+Los 4 de organizar el inventario son de cada uno: quien no los quiera puede no copiarlos (pero libIPN y Kotlin
+van siempre junto con Inventory Profiles Next).
+
+
+ACTUALIZAR CON GIT (recomendado entre amigos)
+---------------------------------------------
+El pack está en un repositorio privado de GitHub. Si usas la carpeta clonada como carpeta del juego, para tener la
+última versión de todos los mods basta con  git pull  (también borra los jars que se hayan quitado).
+
+  1. Instala Git (https://git-scm.com) y acepta la invitación al repositorio que te llegó por GitHub.
+  2. Clónalo en una carpeta nueva, por ejemplo:
+        git clone https://github.com/BR2903/Tecnocinetico-Modpack.git C:\Users\<tu usuario>\AppData\Roaming\.tecnocinetico
+  3. Instala Forge con el instalador de esa carpeta (Opción A, paso 2) y, en la instalación del launcher, pon como
+     "Carpeta del juego" esa misma carpeta. (En Prism: la carpeta .minecraft de la instancia.)
+  4. Para actualizar, con el juego CERRADO:
+        cd C:\Users\<tu usuario>\AppData\Roaming\.tecnocinetico
+        git pull
+  Los mundos, opciones y config que crea el juego no se suben ni se tocan: el repositorio los ignora.
+  No metas jars propios en mods/ (git pull no los borra, pero luego no coincidirán con los de los demás).
+
+
+INSTALAR PARA JUGAR (cada jugador)
+----------------------------------
+IMPORTANTE: tiene que ser Forge 47.4.10 o más nuevo (el instalador de esta carpeta). NO sirve NeoForge 47.1.x ni
+Forge 47.1/47.2: el juego se cierra al cargar. En Prism/CurseForge elige exactamente Forge 47.4.10.
+La carpeta mods debe tener SOLO los archivos de este pack: no añadas Flywheel, Ponder ni MixinExtras sueltos
+(Create ya los trae dentro y una copia vieja suelta puede dar problemas).
+
+Opción A — Launcher oficial de Minecraft
+  1. Abre el launcher oficial y juega una vez a la 1.20.1 vanilla (para que se descargue).
+  2. Haz doble clic en forge-1.20.1-47.4.10-installer.jar  ->  "Install client"  ->  OK.
+     (Si no se abre con doble clic, necesitas Java: https://adoptium.net, versión 17 o superior.)
+  3. En el launcher, ve a "Instalaciones" -> "Nueva instalación":
+        Versión: release 1.20.1-forge-47.4.10
+        Carpeta del juego: una carpeta NUEVA, por ejemplo  C:\Users\<tu usuario>\AppData\Roaming\.tecnocinetico
+     En "Más opciones" -> Argumentos de JVM, cambia -Xmx2G por -Xmx6G (6 GB de RAM; mínimo 4 GB).
+  4. Inicia esa instalación una vez y ciérrala: se creará la carpeta "mods" dentro de la carpeta del juego.
+  5. Copia los archivos de la carpeta mods/ de este pack a esa carpeta "mods".
+  6. Vuelve a iniciar. En el menú principal, "Mods" debe mostrar Tecnocinético, Create, Create Crafts & Additions, JEI y los de inventario.
+
+Opción B — Prism Launcher / CurseForge / Modrinth App
+  Crea una instancia "Minecraft 1.20.1 + Forge 47.4.10", dale 6 GB de RAM y copia los archivos de mods/
+  a la carpeta "mods" de la instancia.
+
+
+SERVIDOR PARA JUGAR CON AMIGOS
+------------------------------
+LAN (lo más fácil): uno crea el mundo, pulsa Esc -> "Abrir en LAN". El mod añade la opción de fuego amigo en esa pantalla.
+
+Servidor dedicado:
+  1. En una carpeta vacía:   java -jar forge-1.20.1-47.4.10-installer.jar --installServer
+  2. Copia a la carpeta "mods" del servidor Tecnocinético, Create, Create Crafts & Additions y JEI. Los de
+     inventario (Inventory Profiles Next, libIPN, Kotlin, Mouse Tweaks) NO van en el servidor: son solo del cliente.
+  3. Ejecuta run.bat una vez. Lee el EULA de Minecraft (https://aka.ms/MinecraftEULA) y, si lo aceptas,
+     pon eula=true en eula.txt.
+  4. En user_jvm_args.txt pon por ejemplo  -Xmx6G  y vuelve a ejecutar run.bat.
+  5. El fuego amigo del servidor se cambia en world/serverconfig/tecnocinetico-server.toml (friendlyFire).
+
+
+PRIMEROS PASOS EN EL JUEGO
+--------------------------
+  - J: Equipo Táctico (munición, comida automática y gadgets: cara, espalda, pies, cinturón y muñeca).
+  - K: Habilidades.   R: recargar.   Alt izquierdo: esquiva.   N: visor nocturno.   M: mapa del Reloj de Navegación.
+  - Las teclas se cambian en Opciones -> Controles -> Tecnocinético.
+  - JEI: pulsa sobre cualquier objeto con R (receta) o U (usos). Las máquinas eléctricas se alimentan con los
+    alternadores de Create Crafts & Additions.
+  - Cofres e inventario (Inventory Profiles Next): botones junto al cofre para ordenar, ordenar por columnas o filas,
+    y meter/sacar todo. Teclas por defecto dentro de un cofre o del inventario: R ordenar (ahí no recarga el arma).
+    Configúralo con su botón de engranaje o en Mods -> Inventory Profiles Next -> Config.
+    Mouse Tweaks: con Mayús + clic y arrastrar mueves pilas de golpe; la rueda del ratón mueve objetos de uno en uno.
+  - El Reloj de Navegación necesita que alguien ponga en órbita el Satélite de Reconocimiento (úsalo por encima de Y 320).
+
+
+SI ALGO FALLA
+-------------
+  Pásale a Claude el archivo  logs/latest.log  (y, si existe, el último de crash-reports/) de la carpeta del juego.

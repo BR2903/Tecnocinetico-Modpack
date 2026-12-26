@@ -1,0 +1,8 @@
+# Solo se sigue el pack: mods, instrucciones e instalador. Todo lo que crea el juego (mundos, config, logs...)
+# queda fuera, así cada uno puede usar esta carpeta como carpeta del juego y actualizar con "git pull".
+/*
+!/.gitignore
+!/.gitattributes
+!/LEEME.txt
+!/forge-1.20.1-47.4.10-installer.jar
+!/mods/
