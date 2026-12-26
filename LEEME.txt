@@ -73,6 +73,11 @@ Servidor dedicado:
      pon eula=true en eula.txt.
   4. En user_jvm_args.txt pon por ejemplo  -Xmx6G  y vuelve a ejecutar run.bat.
   5. El fuego amigo del servidor se cambia en world/serverconfig/tecnocinetico-server.toml (friendlyFire).
+     En el mismo archivo:  explosivesBreakBlocks  (cohetes y granadas de jugadores rompen bloques),
+     flamethrowerIgnites  (el lanzallamas quema el terreno)  y  protectMachines  (no rompen ni queman máquinas,
+     cofres, hornos...). Las tres vienen activadas. Además: /gamerule mobGriefing false  hace que las explosiones
+     no rompan bloques y  /gamerule doFireTick false  que el fuego no se extienda.
+     En un mundo propio o LAN el archivo está en saves/<mundo>/serverconfig/.
 
 
 PRIMEROS PASOS EN EL JUEGO
