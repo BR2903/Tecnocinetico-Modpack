@@ -13,11 +13,15 @@ Contenido
     libIPN-forge-1.20-4.0.2.jar                    Librería que necesita Inventory Profiles Next
     kotlinforforge-4.13.0-all.jar                  Kotlin for Forge, también lo necesita Inventory Profiles Next
     MouseTweaks-forge-mc1.20.1-2.25.1.jar          Mouse Tweaks (opcional, solo cliente: mover objetos arrastrando y con la rueda)
+    cpa-5.9.10-forge+1.20.1.jar                    Custom Player Animations (opcional, solo cliente: animaciones al correr, nadar, trepar...)
+    player-animation-lib-forge-1.0.2-rc1+1.20.jar  playerAnimator, lo necesita Custom Player Animations
+    cloth-config-11.1.165-forge.jar                Cloth Config, también lo necesita Custom Player Animations
 
 Los mods de terceros son los archivos oficiales de Modrinth (comprobados con su huella SHA-1).
 Todos los jugadores deben tener EXACTAMENTE Tecnocinético, Create y Create Crafts & Additions (y JEI recomendado).
 Los 4 de organizar el inventario son de cada uno: quien no los quiera puede no copiarlos (pero libIPN y Kotlin
 van siempre junto con Inventory Profiles Next).
+Los 3 de animaciones también son de cada uno, y van siempre juntos: quien no los tenga verá las animaciones normales.
 
 
 ACTUALIZAR CON GIT (recomendado entre amigos)
@@ -69,6 +73,7 @@ Servidor dedicado:
   1. En una carpeta vacía:   java -jar forge-1.20.1-47.4.10-installer.jar --installServer
   2. Copia a la carpeta "mods" del servidor Tecnocinético, Create, Create Crafts & Additions y JEI. Los de
      inventario (Inventory Profiles Next, libIPN, Kotlin, Mouse Tweaks) NO van en el servidor: son solo del cliente.
+     Tampoco los de animaciones (cpa, player-animation-lib, cloth-config) ni ItemPhysic Lite y CreativeCore.
   3. Ejecuta run.bat una vez. Lee el EULA de Minecraft (https://aka.ms/MinecraftEULA) y, si lo aceptas,
      pon eula=true en eula.txt.
   4. En user_jvm_args.txt pon por ejemplo  -Xmx6G  y vuelve a ejecutar run.bat.
@@ -92,6 +97,7 @@ PRIMEROS PASOS EN EL JUEGO
     y meter/sacar todo. Teclas por defecto dentro de un cofre o del inventario: R ordenar (ahí no recarga el arma).
     Configúralo con su botón de engranaje o en Mods -> Inventory Profiles Next -> Config.
     Mouse Tweaks: con Mayús + clic y arrastrar mueves pilas de golpe; la rueda del ratón mueve objetos de uno en uno.
+  - Animaciones: se ven en tercera persona (F5). Se ajustan o desactivan en Mods -> Custom Player Animations -> Config.
   - El Reloj de Navegación necesita que alguien ponga en órbita el Satélite de Reconocimiento (úsalo por encima de Y 320).
 
 
