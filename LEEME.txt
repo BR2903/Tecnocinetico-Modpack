@@ -83,8 +83,8 @@ Servidor dedicado:
 
 PRIMEROS PASOS EN EL JUEGO
 --------------------------
-  - J: Equipo Táctico (munición, comida automática y gadgets: cara, espalda, pies, cinturón y muñeca).
-  - K: Habilidades.   R: recargar.   Alt izquierdo: esquiva.   N: visor nocturno.   M: mapa del Reloj de Navegación.
+  - J: Exoesqueleto (marco, munición, comida automática, gadgets y módulos).   O: guía de objetivos.
+  - R: recargar.   V: habilidad del exoesqueleto.   B: sigilo.   Alt izquierdo: esquiva.   N: visor nocturno.   M: mapa del Reloj de Navegación.
   - Las teclas se cambian en Opciones -> Controles -> Tecnocinético.
   - JEI: pulsa sobre cualquier objeto con R (receta) o U (usos). Las máquinas eléctricas se alimentan con los
     alternadores de Create Crafts & Additions.
