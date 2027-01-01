@@ -16,12 +16,18 @@ Contenido
     cpa-5.9.10-forge+1.20.1.jar                    Custom Player Animations (opcional, solo cliente: animaciones al correr, nadar, trepar...)
     player-animation-lib-forge-1.0.2-rc1+1.20.jar  playerAnimator, lo necesita Custom Player Animations
     cloth-config-11.1.165-forge.jar                Cloth Config, también lo necesita Custom Player Animations
+    embeddium-0.3.31+mc1.20.1.jar                  Embeddium (rendimiento, solo cliente: dibuja el mundo más rápido)
+    ImmediatelyFast-Forge-1.5.7+1.20.4.jar         ImmediatelyFast (rendimiento, solo cliente: mobs, partículas e interfaz)
+    modernfix-forge-5.29.2+mc1.20.1.jar            ModernFix (rendimiento: arranque y memoria)
+    ferritecore-6.0.1-forge.jar                    FerriteCore (rendimiento: memoria)
 
 Los mods de terceros son los archivos oficiales de Modrinth (comprobados con su huella SHA-1).
 Todos los jugadores deben tener EXACTAMENTE Tecnocinético, Create y Create Crafts & Additions (y JEI recomendado).
 Los 4 de organizar el inventario son de cada uno: quien no los quiera puede no copiarlos (pero libIPN y Kotlin
 van siempre junto con Inventory Profiles Next).
 Los 3 de animaciones también son de cada uno, y van siempre juntos: quien no los tenga verá las animaciones normales.
+Los 4 de rendimiento también son de cada uno: si el juego falla o algo se ve raro, quita primero Embeddium y luego
+ImmediatelyFast. No los mezcles con OptiFine. En Opciones -> Vídeo deja las partículas en "Todas".
 
 
 ACTUALIZAR CON GIT (recomendado entre amigos)
@@ -74,6 +80,7 @@ Servidor dedicado:
   2. Copia a la carpeta "mods" del servidor Tecnocinético, Create, Create Crafts & Additions y JEI. Los de
      inventario (Inventory Profiles Next, libIPN, Kotlin, Mouse Tweaks) NO van en el servidor: son solo del cliente.
      Tampoco los de animaciones (cpa, player-animation-lib, cloth-config) ni ItemPhysic Lite y CreativeCore.
+     Embeddium e ImmediatelyFast tampoco; ModernFix y FerriteCore sí se pueden poner (opcionales).
   3. Ejecuta run.bat una vez. Lee el EULA de Minecraft (https://aka.ms/MinecraftEULA) y, si lo aceptas,
      pon eula=true en eula.txt.
   4. En user_jvm_args.txt pon por ejemplo  -Xmx6G  y vuelve a ejecutar run.bat.
